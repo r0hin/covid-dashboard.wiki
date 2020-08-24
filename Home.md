@@ -1,6 +1,12 @@
 
 # Covid-19 Dashboard
 ## Y9 Design Collaboration Project
+This was originally created on GitLab as an organization, but was later moved here.
+
+Created by [John Liu](https://github.com/WolfyWolf33) and [I](https://github.com/r0hin)
+
+<br><br>
+
 <h4>Valuable Pages</h4>
 
 [Home Page](https://github.com/r0hin/covid-dashboard/wiki)
