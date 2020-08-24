@@ -3,14 +3,12 @@
 ## Y9 Design Collaboration Project
 <h4>Valuable Pages</h4>
 
-[Home Page](https://gitlab.com/y9colab/covid-19-dashboard/-/wikis/1.-Home-Page)
+[Home Page](https://github.com/r0hin/covid-dashboard/wiki)
 <br>
-[Daily Logs](https://gitlab.com/y9colab/covid-19-dashboard/-/wikis/2.-Daily-Logs)
+[Daily Logs](https://github.com/r0hin/covid-dashboard/wiki/1.-Daily-Logs)
 <br>
 [The Product](https://zoonk.surf/i?s=8xc9jWV7ZDXfEfEP1j2m)
 <br>
-[Closed Issue Tracking](https://gitlab.com/y9colab/covid-19-dashboard/-/issues?scope=all&utf8=%E2%9C%93&state=closed)
+[Closed Issue Tracking](https://github.com/r0hin/covid-dashboard/issues)
 <br>
-[Changes made to Design](https://gitlab.com/y9colab/covid-19-dashboard/-/wikis/3.-Changes)
-<br>
-[Milestone "Release"](https://gitlab.com/y9colab/covid-19-dashboard/-/milestones/1)
+[Changes made to Design](https://github.com/r0hin/covid-dashboard/wiki/2.-Changes)
