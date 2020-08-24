@@ -1,7 +1,7 @@
 
 # Covid-19 Dashboard
 ## Y9 Design Collaboration Project
-This was originally created on GitLab as an organization, but was later moved here.
+This was originally created on GitLab as an organization as per assignment instructions, but was later moved here.
 
 Created by [John Liu](https://github.com/WolfyWolf33) and [I](https://github.com/r0hin)
 
